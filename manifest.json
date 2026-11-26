@@ -1,0 +1,27 @@
+{
+  "name": "أفق اليمن التعليمي",
+  "short_name": "أفق اليمن",
+  "description": "منصة أفق اليمن التعليمي لجميع الصفوف من الأول الأساسي إلى الثالث الثانوي (علمي وأدبي) وفق النظام التعليمي اليمني",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8fafc",
+  "theme_color": "#1E3A8A",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
